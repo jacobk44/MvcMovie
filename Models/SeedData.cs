@@ -52,6 +52,39 @@ public static class SeedData
                     Rating = "W",
                     Price = 3.99M
                 }
+                ,
+                new Movie
+                {
+                    Title = "Cry no More",
+                    ReleaseDate = DateTime.Parse("2000-9-15"),
+                    Genre = "Action",
+                    Rating = "A",
+                    Price = 3.00M
+                },
+                new Movie
+                {
+                    Title = "Try It",
+                    ReleaseDate = DateTime.Parse("2022-11-29"),
+                    Genre = "Western",
+                    Rating = "W",
+                    Price = 1.99M
+                },
+                new Movie
+                {
+                    Title = "After One",
+                    ReleaseDate = DateTime.Parse("1970-2-20"),
+                    Genre = "Action",
+                    Rating = "A",
+                    Price = 5.09M
+                },
+                new Movie
+                {
+                    Title = "Kicking ",
+                    ReleaseDate = DateTime.Parse("1988-4-17"),
+                    Genre = "Action",
+                    Rating = "A",
+                    Price = 9.99M
+                }
             );
             context.SaveChanges();
         }
